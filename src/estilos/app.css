@@ -1,0 +1,63 @@
+/* Estilos da aplicação */
+
+html{
+  background-image: url('../img/image\ 72.png');
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Container principal */
+.app-container {
+  display: flex;
+  flex-direction: column;
+  height: auto;
+
+}
+
+/* Estilos da barra de navegação */
+.navbar {
+  background-color: #014BA0; /* Cor de fundo da navegação */
+  width: 100%;
+  height: 60px;
+  opacity: 0.9;
+}
+
+/* Lista de itens de navegação */
+.nav-menu {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  list-style-type: none;
+}
+
+/* Estilos dos itens de navegação */
+.nav-item {
+  padding: 3px 12px;
+}
+
+/* Estilos dos links de navegação */
+.nav-link {
+  text-decoration: none;
+  color: white;
+  border-radius: 5px;
+  padding: 10px;
+  transition: background-color 0.3s ease; /* Adicionando transição suave */
+}
+
+
+/* Estilos dos links de navegação ao passar o mouse */
+.nav-link:hover {
+  background-color: #136bcfbd; /* Cor de fundo ao passar o mouse */
+}
+
+/* Conteúdo principal */
+.content {
+  flex: 1;
+  padding: 5px;
+}
+
+/* Títulos */
+.title {
+  color: white;
+}
